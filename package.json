@@ -39,7 +39,7 @@
     "@iobroker/testing": "^6.3.4",
     "@tsconfig/node22": "^22.0.7",
     "@types/imap": "^0.8.43",
-    "@types/node": "^22.20.4",
+    "@types/node": "^22.20.7",
     "typescript": "~6.0.3"
   },
   "main": "main.js",
